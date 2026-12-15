@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Woongchan Nam</title>
+<meta name="claude:search" content="A personal research homepage for an AI engineer working on efficient autonomous-driving models, in the style of a github.io academic site. It has a sticky sidebar with photo and links, an animated career road where a small car drives past each stage, latest news, filterable publications with teaser figures and TL;DR toggles, a scrolling strip of partner logos, project cards, honors, experience and education. Light blue identity with highlights that animate on scroll.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%235aa9ff'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EWN%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1018);--ink:light-dark(#141a24,#e6ecf5);--sub:light-dark(#5d6878,#98a4b6);--line:light-dark(#e4eaf2,#1f2836);--soft:light-dark(#f3f8ff,#111926);--sky:#5aa9ff;--acc:light-dark(#1f6fd1,#8cc4ff);--mark:light-dark(#d6e9ff,#1a3a5e);--mono:"JetBrains Mono",ui-monospace,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Pretendard Variable",Pretendard,-apple-system,system-ui,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:6px}
+h2{font-size:22px;font-weight:700;letter-spacing:-.01em;margin:0 0 18px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--sky);transform:rotate(45deg)}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+section{padding:44px 0 8px}
+.hl{background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 85%/0% 42%;transition:background-size .9s cubic-bezier(.2,.7,.2,1);padding:0 2px}
+.hl.in{background-size:100% 42%}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}.hl{background-size:100% 42%}}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:270px minmax(0,1fr);gap:64px}
+@media(max-width:960px){.wrap{grid-template-columns:1fr;gap:0}}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#9fd0ff,var(--sky),#2f7fe6);z-index:20}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div class="wrap">
+
+<style>
+aside{position:sticky;top:0;height:100vh;padding:48px 0 24px;display:flex;flex-direction:column;gap:16px;overflow-y:auto}
+.me{position:relative;width:136px;height:136px;flex:none;margin:6px 0 0 6px}
+.me img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;border-radius:50%;display:block;position:relative}
+.me::before{content:"";position:absolute;inset:-5px;border-radius:50%;background:conic-gradient(from 0deg,#cfe6ff,var(--sky),#2f7fe6,#cfe6ff);animation:spin 8s linear infinite}
+.me::after{content:"";position:absolute;inset:-2px;border-radius:50%;background:var(--bg)}
+.me img{z-index:1}
+@keyframes spin{to{transform:rotate(1turn)}}
+aside h1{font-size:26px;line-height:1.15;margin:4px 0 0;letter-spacing:-.02em}
+.kr{color:var(--sub);font-size:15px;margin:2px 0 0}
+.aff{font-size:14px;color:var(--sub);line-height:1.55;margin:0;display:flex;gap:10px;align-items:flex-start}
+.aff img{width:30px;height:30px;flex:none;margin-top:2px}
+.aff b{color:var(--ink);font-weight:650}
+.soc{display:flex;flex-wrap:wrap;gap:6px}
+.soc a{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 11px;border:1px solid var(--line);border-radius:999px;color:var(--ink);font-size:13.5px;transition:border-color .2s,background .2s,transform .2s}
+.soc a:hover{border-color:var(--sky);background:var(--soft);text-decoration:none;transform:translateY(-2px)}
+.soc svg{width:15px;height:15px;fill:currentColor}
+.toc{display:flex;flex-direction:column;gap:2px;margin-top:8px;font-size:14.5px;border-left:1px solid var(--line)}
+.toc a{color:var(--sub);padding:5px 0 5px 14px;margin-left:-1px;border-left:2px solid transparent;transition:color .2s,border-color .2s,padding .2s}
+.toc a:hover{color:var(--ink);text-decoration:none;padding-left:18px}
+.toc a.on{color:var(--acc);border-left-color:var(--sky);font-weight:650}
+@media(max-width:960px){
+ aside{position:static;height:auto;padding:32px 0 0;display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 18px;align-items:center;overflow:visible}
+ .me{width:96px;height:96px;grid-row:span 3}
+ aside h1{font-size:24px}
+ .soc{grid-column:1/-1;margin-top:12px}
+ .toc{grid-column:1/-1;position:sticky;top:0;z-index:9;flex-direction:row;overflow-x:auto;border:0;border-bottom:1px solid var(--line);background:var(--bg);margin:14px -24px 0;padding:0 18px;gap:0}
+ .toc a{border:0;border-bottom:2px solid transparent;padding:12px 10px;white-space:nowrap;flex:none}
+ .toc a:hover{padding-left:10px}
+ .toc a.on{border-bottom-color:var(--sky)}
+}
+</style>
+<aside>
+  <div class="me"><img src="img/me.jpg" alt="Woongchan Nam"></div>
+  <div>
+    <h1>Woongchan Nam</h1>
+    <p class="kr">남웅찬</p>
+  </div>
+  <p class="aff"><img src="img/lg_mark.png" alt="LG Innotek"><span><b>AI Engineer</b>, LG Innotek<br>CTO / Physical AI Sensing Lab<br>AD System Development Team</span></p>
+  <div class="soc">
+    <a href="mailto:woongchan789@naver.com" title="woongchan789@naver.com"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm14 10V9.8l-7 4.5-7-4.5V17z"/></svg>Email</a>
+    <a href="https://github.com/woongchan789"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2"/></svg>GitHub</a>
+    <a href="https://woongchan789.tistory.com/"><svg viewBox="0 0 24 24"><path d="M4 4h16v2H4zm0 4h10v2H4zm0 4h16v2H4zm0 4h10v2H4z"/></svg>Blog</a>
+    <a href="https://special-ornament-de4.notion.site/"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zm8 1.5V8h4.5zM8 12h8v1.5H8zm0 3.5h8V17H8z"/></svg>Portfolio</a>
+  </div>
+  <nav class="toc" id="toc">
+    <a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#honors">Honors</a><a href="#education">Education</a>
+  </nav>
+</aside>
+
+<main>
+
+<style>
+#about{padding-top:48px}
+.road{position:relative;margin:0 0 28px;padding:16px 18px 14px;border-radius:16px;background:linear-gradient(120deg,light-dark(#eef6ff,#0f1a2b),light-dark(#e1efff,#132741));border:1px solid var(--line)}
+.road .rt{font:12px var(--mono);color:var(--acc);margin:0 0 4px}
+.lane{position:relative;height:34px;margin:4px 8% 0}
+.lane::before{content:"";position:absolute;left:-4%;right:-4%;top:15px;height:4px;border-radius:2px;background:repeating-linear-gradient(90deg,color-mix(in srgb,var(--sky) 55%,transparent) 0 14px,transparent 14px 26px);background-size:26px 4px;animation:dash 1s linear infinite}
+@keyframes dash{to{background-position:-26px 0}}
+.car{position:absolute;top:2px;left:calc(var(--t,0)*100%);width:44px;height:30px;transform:translateX(-50%);transition:left .1s linear}
+.car svg{width:100%;height:100%;display:block;filter:drop-shadow(0 3px 6px rgba(31,111,209,.35))}
+.stops{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:6px}
+.stop{text-align:center;padding:4px 2px;border-radius:10px;transition:background .4s,transform .4s;cursor:default}
+.stop i{display:block;width:12px;height:12px;margin:0 auto 6px;border-radius:50%;border:2px solid var(--sky);background:var(--bg);transition:background .4s,box-shadow .4s}
+.stop.on i{background:var(--sky);box-shadow:0 0 0 5px color-mix(in srgb,var(--sky) 25%,transparent)}
+.stop.on{background:color-mix(in srgb,var(--bg) 55%,transparent)}
+.stop time{display:block;font:12px var(--mono);color:var(--sub)}
+.stop b{display:block;font-size:14px;line-height:1.3;margin:2px 0}
+.stop small{display:block;font-size:12.5px;color:var(--sub);line-height:1.35}
+.stop.here b{color:var(--acc)}
+@media(max-width:640px){
+ .road{display:grid;grid-template-columns:34px minmax(0,1fr);gap:0 10px}
+ .road .rt{grid-column:1/-1}
+ .lane{margin:0;height:auto}
+ .lane::before{left:15px;right:auto;top:0;bottom:0;width:4px;height:auto;background:repeating-linear-gradient(180deg,color-mix(in srgb,var(--sky) 55%,transparent) 0 14px,transparent 14px 26px);background-size:4px 26px;animation:dashv 1s linear infinite}
+ @keyframes dashv{to{background-position:0 -26px}}
+ .car{left:17px;top:calc(var(--t,0)*92%);transform:translateX(-50%) rotate(90deg);width:36px;height:24px}
+ .stops{grid-template-columns:1fr;gap:4px;margin:0}
+ .stop{text-align:left;display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:baseline}
+ .stop i{display:none}
+ .stop b,.stop small{grid-column:2}
+}
+.big{font-size:clamp(26px,3.4vw,38px);line-height:1.28;font-weight:750;letter-spacing:-.025em;margin:0 0 20px;max-width:22ch}
+.now{font:14px/1.4 var(--mono);color:var(--sub);margin:0 0 24px}
+.now b{color:var(--acc);font-weight:500;border-right:2px solid var(--sky);padding-right:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{border-color:transparent}}
+.about p{max-width:68ch;margin:0 0 14px}
+@media(max-width:960px){#about{padding-top:28px}}
+</style>
+<section id="about" class="about">
+  <div class="road rv" id="road">
+    <p class="rt">my road so far</p>
+    <div class="lane"><span class="car" id="car"><svg viewBox="0 0 64 40" aria-hidden="true"><rect x="4" y="10" width="56" height="20" rx="9" fill="#5aa9ff"/><path d="M18 10 L24 3 H40 L48 10Z" fill="#2f7fe6"/><rect x="26" y="5" width="12" height="6" rx="1.5" fill="#d6e9ff"/><circle cx="17" cy="31" r="6" fill="#141a24"/><circle cx="47" cy="31" r="6" fill="#141a24"/><circle cx="17" cy="31" r="2.2" fill="#d6e9ff"/><circle cx="47" cy="31" r="2.2" fill="#d6e9ff"/><rect x="56" y="15" width="5" height="4" rx="1.5" fill="#fff3b0"/></svg></span></div>
+    <div class="stops" id="stops">
+      <div class="stop"><i></i><time>2017</time><b>Industrial Engineering</b><small>Hongik University</small></div>
+      <div class="stop"><i></i><time>2022</time><b>Camera Image Quality</b><small>BREMOLA for driving cameras</small></div>
+      <div class="stop"><i></i><time>2023</time><b>Industrial Anomaly Detection</b><small>Korea University, DSBA</small></div>
+      <div class="stop"><i></i><time>2025</time><b>Efficient Driving VLA</b><small>LG Innotek</small></div>
+      <div class="stop here"><i></i><time>Now</time><b>Neural Simulation</b><small>Closed-loop evaluation</small></div>
+    </div>
+  </div>
+  <p class="big rv">I make driving AI <span class="hl">small enough to run in a car</span> and <span class="hl">robust enough to trust</span>.</p>
+  <p class="now rv">present → <b id="typer">Model Pruning</b></p>
+  <div class="rv">
+    <p>I'm an AI engineer at <strong>LG Innotek</strong>, where I take large Vision-Language-Action (VLA) driving models and get them running on real automotive chips through <span class="hl">Pruning, Quantization and On-Device Deployment</span> on Qualcomm and NVIDIA Jetson / Thor. Now I'm working on <span class="hl">Neural Simulation</span> (Gaussian Splatting, World Models) to test driving models in closed loop.</p>
+    <p>Before that I did my M.S. at <strong>Korea University</strong> in the <a href="https://dsba.snu.ac.kr/">DSBA Lab</a>, advised by Prof. Pilsung Kang, working on <span class="hl">Industrial Anomaly Detection</span> and Vision-Language Models. I studied industrial engineering, so I care about one thing most: does the model actually work in the field?</p>
+  </div>
+</section>
+
+<style>
+.news{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:14px;padding:9px 6px;align-items:baseline;border-radius:8px;transition:background .2s}
+.news li:hover{background:var(--soft)}
+.news li+li{border-top:1px dashed var(--line)}
+.news time{font:13px var(--mono);color:var(--sub)}
+.new{font:600 10.5px var(--mono);color:#fff;background:linear-gradient(90deg,var(--sky),#2f7fe6);padding:1px 6px;border-radius:4px;margin-right:6px;vertical-align:2px;animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--sky) 25%,transparent)}}
+.news li.hide{display:none}
+.more{margin-top:10px;background:none;border:1px solid var(--line);border-radius:999px;color:var(--sub);font:inherit;font-size:14px;padding:0 16px;height:40px;cursor:pointer;transition:all .2s}
+.more:hover{border-color:var(--sky);color:var(--acc)}
+</style>
+<section id="news">
+  <h2>Latest News</h2>
+  <ul class="news rv" id="newsList"></ul>
+  <button class="more" id="moreNews" type="button">Show more</button>
+</section>
+
+<style>
+.legend{font-size:13.5px;color:var(--sub);margin:-6px 0 14px;display:flex;gap:18px}
+.filt{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.filt button{font:inherit;font-size:14px;height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--sub);cursor:pointer;transition:all .2s}
+.filt button:hover{border-color:var(--sky);color:var(--acc)}
+.filt button[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.pub{position:relative;display:grid;grid-template-columns:272px minmax(0,1fr);gap:24px;padding:22px 14px;margin:0 -14px;border-radius:14px;transition:background .3s}
+.pub::before{content:"";position:absolute;inset:0;border-radius:14px;background:radial-gradient(360px circle at var(--x,50%) var(--y,50%),color-mix(in srgb,var(--sky) 12%,transparent),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+.pub:hover::before{opacity:1}
+.pub+.pub{border-top:1px solid var(--line)}
+.pub.gone{display:none}
+.media{position:relative;border-radius:10px;overflow:hidden;background:var(--soft);aspect-ratio:16/10;border:1px solid var(--line);align-self:start}
+.media img,.media video{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.pub:hover .media img,.pub:hover .media video{transform:scale(1.06)}
+.media .fit{object-fit:contain;background:#fff}
+.media.dk{background:#0c1422}.media.dk video{object-fit:contain}
+.fx{position:absolute;inset:0;background:#f5f9ff;color:#14203a;font:10.5px/1.3 "Pretendard Variable",sans-serif}
+.xo{display:flex;flex-direction:column;padding:10px 12px}
+.xo .ttl{font-weight:700;font-size:12px}
+.xo .lg{font-size:11px}
+.xo .cols{flex:1;display:flex;align-items:flex-end;gap:4%;padding:8px 2px 4px;border-bottom:1px solid #cfdcf0}
+.xo .c{flex:1;height:100%;display:flex;align-items:flex-end;gap:12%;position:relative;animation:pr 7s infinite}
+.xo .c i{flex:1;height:var(--h);border-radius:2px 2px 0 0;transform-origin:bottom;animation:gr 7s infinite}
+.xo .c i:first-child{background:#2f7fe6}.xo .c i+i{background:#f0a531}
+.xo .c.p::after{content:"×";position:absolute;left:50%;bottom:2px;transform:translateX(-50%);color:#e0453a;font-weight:800;font-size:14px;opacity:0;animation:xx 7s infinite}
+.xo .c.p{animation-name:prn}
+.xo .lg{display:flex;gap:10px;margin-top:6px;font-size:11px;color:#4a5a78}.xo .lg b{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px}
+@keyframes gr{0%{transform:scaleY(0)}25%,100%{transform:scaleY(1)}}
+@keyframes prn{0%,45%{opacity:1}60%,92%{opacity:.18}100%{opacity:1}}
+@keyframes pr{0%,100%{opacity:1}}
+@keyframes xx{0%,48%{opacity:0}58%,92%{opacity:1}100%{opacity:0}}
+.wp{cursor:ew-resize;touch-action:pan-y;user-select:none;background:#000}
+.wp .im{position:absolute;left:0;right:0;top:24px;bottom:0}
+.wp .im img,.wp .im svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wp .top,.wp .bar .l{clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
+.wp .top{filter:saturate(1.1)}
+.wp .tint{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0);background:rgba(217,83,79,.14);box-shadow:inset 0 0 0 3px #d9534f}
+.wp .tint2{position:absolute;inset:0;clip-path:inset(0 0 0 var(--p,50%));background:rgba(47,127,230,.12);box-shadow:inset 0 0 0 3px #2f7fe6}
+.wp path{fill:none;stroke:#ffd84d;stroke-width:5;stroke-dasharray:20 12;animation:ants 1.2s linear infinite}
+@keyframes ants{to{stroke-dashoffset:-32}}
+.wp .bar{position:absolute;left:0;right:0;top:0;height:24px}
+.wp .bar span{position:absolute;inset:0;display:flex;align-items:center;font:700 11px var(--mono);color:#fff;padding:0 8px;white-space:nowrap}
+.wp .bar .r{background:#2f7fe6;justify-content:flex-end}
+.wp .bar .l{background:#d9534f}
+.wp .hd{position:absolute;top:0;bottom:0;left:var(--p,50%);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 10px rgba(255,255,255,.8)}
+.wp .hd::after{content:"⟷";position:absolute;top:55%;left:50%;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;background:#fff;color:#1f6fd1;display:grid;place-items:center;font-size:14px;font-weight:700;box-shadow:0 2px 10px rgba(0,0,0,.4)}
+.wp .ok{position:absolute;bottom:7px;font:700 9.5px var(--mono);color:#fff;padding:2px 6px;border-radius:4px}
+.wp .ok.bad{left:8px;background:#d9534f}.wp .ok.good{right:8px;background:#18a35b}
+.rk{display:grid;grid-template-columns:34% 1fr;gap:8px;padding:8px}
+.rk img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+.rk ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:0}
+.rk li{position:relative;padding:3px 6px;border-radius:5px;background:#e6eefb;overflow:hidden;border:1.5px solid transparent;transition:border-color .3s,background .3s}
+.rk li span{position:relative}
+.rk li::before{content:"";position:absolute;inset:0;width:var(--w,0%);background:#cfe3ff;transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.rk li.best{border-color:#2f7fe6;background:#fff}
+.rk li.best::after{content:"BEST";position:absolute;right:3px;bottom:2px;font:700 9px var(--mono);color:#fff;background:#2f7fe6;padding:1px 4px;border-radius:3px}
+.badge{position:absolute;bottom:8px;left:8px;font:600 11px var(--mono);background:var(--sky);color:#fff;padding:2px 7px;border-radius:4px}
+.pub h3{font-size:17px;line-height:1.4;margin:0 0 6px;font-weight:700}
+.au{font-size:14.5px;color:var(--sub);margin:0 0 6px;line-height:1.55}.au b{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--sky);text-decoration-thickness:2px;text-underline-offset:3px}
+.ven{font-size:14.5px;margin:0 0 10px}.ven i{color:var(--ink)}
+.ven .st{font:500 11.5px var(--mono);padding:2px 7px;border-radius:4px;margin-left:6px;background:var(--soft);border:1px solid var(--line);color:var(--sub);white-space:nowrap}
+.ven .st.ok{background:var(--mark);border-color:transparent;color:var(--acc)}
+.btns{display:flex;flex-wrap:wrap;gap:6px}
+.btns a,.btns button{font:500 12.5px var(--mono);height:32px;display:inline-flex;align-items:center;padding:0 12px;border-radius:6px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer;transition:all .2s}
+.btns a:hover,.btns button:hover,.btns button[aria-expanded=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);text-decoration:none;transform:translateY(-1px)}
+.tldr{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}
+.tldr.open{grid-template-rows:1fr}
+.tldr>div{overflow:hidden}
+.tldr p{margin:10px 0 0;padding:12px 14px;border-left:3px solid var(--sky);background:var(--soft);border-radius:0 8px 8px 0;font-size:15px}
+.talks{list-style:none;padding:0;margin:26px 0 0}
+.talks li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:14px;padding:7px 0;font-size:15px}
+.talks time{font:13px var(--mono);color:var(--sub)}.talks small{color:var(--sub)}
+@media(max-width:640px){.pub{grid-template-columns:1fr;gap:14px}.media{max-width:420px}}
+</style>
+<section id="publications">
+  <h2>Publications</h2>
+  <p class="legend"><span>* Equal contribution</span><span>† Corresponding author</span></p>
+  <div class="filt" id="filt" role="group" aria-label="Filter publications"></div>
+  <div id="pubs"></div>
+  <h3 style="font-size:16px;margin:30px 0 0">Talks &amp; Domestic Conferences</h3>
+  <ul class="talks rv" id="talks"></ul>
+</section>
+
+<style>
+.marq{position:relative;overflow:hidden;margin:0 0 18px;padding:14px 0;border-block:1px solid var(--line);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marq div{display:flex;gap:14px;width:max-content;align-items:center;animation:slide 32s linear infinite}
+.marq:hover div{animation-play-state:paused}
+.marq span{flex:none;height:48px;padding:0 18px;border-radius:12px;background:#fff;border:1px solid light-dark(var(--line),transparent);display:flex;align-items:center;justify-content:center}
+.marq img{height:28px;width:auto;filter:grayscale(1);opacity:.7;transition:filter .3s,opacity .3s}
+.marq span:hover img{filter:none;opacity:1}
+@keyframes slide{to{transform:translateX(-50%)}}
+.marq span:has(img[src*=kogas]) img,.marq span:has(img[src*=kakao]) img{height:34px;border-radius:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:12px;padding:18px;border:1px solid var(--line);border-radius:14px;color:var(--ink);transition:transform .3s,border-color .3s,box-shadow .3s;transform-style:preserve-3d}
+a.card:hover{border-color:var(--sky);box-shadow:0 14px 30px -18px var(--sky);text-decoration:none}
+.plate{height:56px;display:flex;align-items:center;justify-content:center;padding:0 12px;border-radius:10px;background:#fff;border:1px solid light-dark(var(--line),transparent)}
+.plate img{max-height:34px;max-width:100%;width:auto}
+.plate.sq img{max-height:46px;border-radius:6px}
+.card h3{font-size:16px;line-height:1.35;margin:0}
+.card .who{font-size:13px;color:var(--acc);margin:-8px 0 0;font-weight:650}
+.card p{margin:0;font-size:14.5px;color:var(--sub);line-height:1.55}
+.card .kw{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto}
+.card .kw em{font-style:normal;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--soft);border:1px solid var(--line);color:var(--sub)}
+.card .go{font:12px var(--mono);color:var(--acc)}
+</style>
+<section id="projects">
+  <h2>Industry Projects</h2>
+  <div class="marq" aria-label="Organizations I have worked with"><div id="marq"></div></div>
+  <div class="grid" id="proj"></div>
+</section>
+
+<style>
+.tl{position:relative;padding-left:22px}
+.tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--sky),var(--line))}
+.ti{position:relative;padding:0 0 26px}
+.ti::before{content:"";position:absolute;left:-22px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--sky)}
+.ti.cur::before{background:var(--sky);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--sky) 60%,transparent)}70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.ti .lo{height:26px;width:auto;max-width:190px;object-fit:contain;object-position:left;margin:0 0 8px;display:block}
+.ti .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px}
+.ti h3{font-size:17px;margin:0}.ti time{font:13px var(--mono);color:var(--sub)}
+.ti .r{margin:2px 0 6px;color:var(--sub);font-size:15px}
+.ti ul{margin:0;padding-left:18px;font-size:15px}.ti li{margin:3px 0}
+.ti li b{color:var(--acc)}
+</style>
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="tl rv" id="exp"></div>
+</section>
+
+<section id="honors">
+  <h2>Honors &amp; Awards</h2>
+  <ul class="news rv" id="hon"></ul>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="tl rv" id="edu"></div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px 20px;margin:0;font-size:15px}
+.sk dt{font-weight:700}.sk dd{margin:0;color:var(--sub)}
+footer{margin:56px 0 40px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.wn{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,#9fd0ff,var(--sky),#2f7fe6);color:#fff;font:700 11px var(--mono);margin-right:8px;vertical-align:middle}
+@media(max-width:560px){.sk{grid-template-columns:1fr}.sk dd{margin-bottom:8px}}
+</style>
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="sk rv">
+    <dt>Efficient AI</dt><dd>Pruning, Quantization, On-Device Deployment (Qualcomm, NVIDIA Jetson / Thor), Latency Profiling</dd>
+    <dt>Modeling</dt><dd>PyTorch, VLA / VLM, LoRA, Distillation, Anomaly Detection, Time Series</dd>
+    <dt>Simulation</dt><dd>Isaac Sim, AlpaSim / NuRec Closed-Loop Evaluation, Neural Simulation</dd>
+    <dt>LLM</dt><dd>RAG, MCP, LLM Evaluation, Agents</dd>
+  </dl>
+</section>
+
+<footer><span><span class="wn">WN</span>© 2026 Woongchan Nam</span><span>Last updated Dec 2026</span></footer>
+</main>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const ME='Woongchan Nam';
+const bold=s=>s.replace(ME,'<b>'+ME+'</b>');
+const N='https://special-ornament-de4.notion.site/p/';
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* typing */
+const words=['Model Pruning','Quantization','On-Device Deployment','Neural Simulation','Closed-Loop Evaluation'];
+const ty=$('typer');let wi=0,ci=words[0].length,del=true;
+if(!still){setTimeout(function tick(){if(del){ci--;if(ci<=0){del=false;wi=(wi+1)%words.length}}else ci++;
+ const cur=words[wi];ty.textContent=cur.slice(0,Math.max(ci,0));
+ let t=del?32:68;if(!del&&ci>=cur.length){del=true;t=1800}setTimeout(tick,t)},1800)}
+
+/* news */
+const news=[
+ ['Nov 2026','<b>MoOP</b> is out on <a href="https://arxiv.org/abs/2611.31240">arXiv</a> and under review at <b>ICLR 2027</b>.',1],
+ ['2026','<b>One Loss Is Not Enough</b> was accepted to the <b>NeurIPS 2026 Workshop</b> (VLM4RWD).',1],
+ ['2026','Placed <b>6th</b> in Track 1 of the NVIDIA Physical AI AV OOD Reasoning Challenge.'],
+ ['Oct 2025','Joined <b>LG Innotek</b> as an AI engineer for autonomous driving.'],
+ ['Aug 2025','Received my M.S. from <b>Korea University</b>.'],
+ ['2025','<b>RealSynth</b> is under review at <i>Information Sciences</i>.'],
+ ['Jan 2025','<b>BREMOLA</b> was published in <i>Vehicles</i>.'],
+ ['Jun 2024','Won <b>1st place</b> at the CVPR 2024 NICE Challenge (Caption Re-ranking).'],
+ ['Feb 2023','Graduated <b>summa cum laude</b> from Hongik University.']];
+$('newsList').innerHTML=news.map((n,i)=>`<li class="${i>5?'hide':''}"><time>${n[0]}</time><span>${n[2]?'<span class="new">NEW</span>':''}${n[1]}</span></li>`).join('');
+$('moreNews').onclick=e=>{const h=document.querySelectorAll('#newsList li.hide');if(h.length){h.forEach(l=>l.classList.remove('hide'));e.target.textContent='Show less'}else{document.querySelectorAll('#newsList li').forEach((l,i)=>i>5&&l.classList.add('hide'));e.target.textContent='Show more'}};
+
+/* publications */
+const pubs=[
+ {t:'MoOP: Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action',
+  a:'Seongchan Kim, Soowon Son, Sangoh Kim, Hyunah Ko, Eunbeen Hong, Hyunkoo Lee, Sanghyun Lee, WonJun Moon, Kihong Kim, Dongyeon Son, Woongchan Nam, Seungryong Kim†',
+  v:'arXiv Preprint, 2026',st:'ICLR 2027 Under Review',tags:['ad','eff'],
+  m:{v:'img/moop.mp4',p:'img/moop.jpg'},
+  tl:'Pruning a driving VLA by one objective breaks the other: keep only what reasoning needs and the car crashes, keep only what driving needs and the explanation goes wrong. MoOP scores every part of the model for both reasoning and action and removes what neither needs.',
+  l:[['arXiv','https://arxiv.org/abs/2611.31240'],['Project','https://cvlab-kaist.github.io/MoOP/'],['Code','https://github.com/cvlab-kaist/MoOP']]},
+ {t:'One Loss Is Not Enough: Cross-Objective Structured Pruning for Reasoning VLA Models',
+  a:'Woongchan Nam, with KAIST CVLAB',
+  v:'NeurIPS 2026 Workshop (VLM4RWD)',st:'Accepted',ok:1,tags:['ad','eff'],
+  m:{x:'xo'},
+  tl:'Standard LLM pruning ranks weights by the language loss alone. A reasoning VLA is trained on two losses, one for reasoning (CE) and one for actions (FM), so we rank weights by both at once.',
+  l:[['Project',N+'One-Loss-Is-Not-Enough-Cross-Objective-Structured-Pruning-for-Reasoning-VLA-Models-3d8547aeecd580a79252c3d3f2d936ff']]},
+ {t:'RealSynth: A Realistic Anomaly Synthesis Strategy in 3D Anomaly Detection',
+  a:'Woongchan Nam, Woojun Lee, Pilsung Kang†',
+  v:'Information Sciences',st:'Under Review',tags:['anom'],
+  m:{x:'wp'},
+  tl:'Some defects only show up with depth, so 3D anomaly detection needs fake defects to train on. Existing methods paste boxes or blobs; RealSynth makes defects that follow the object’s real surface in both the image and the point cloud.',
+  l:[['Project',N+'RealSynth-A-Realistic-Anomaly-Synthesis-Strategy-in-3D-Anomaly-Detection-245547aeecd580b89acae77f10a7a1c7']]},
+ {t:'No-Reference Image Quality Assessment with Moving Spectrum and Laplacian Filter for Autonomous Driving Environment',
+  a:'Woongchan Nam, T. Youn, Chunghun Ha',
+  v:'Vehicles 7(1), 8, 2025',st:'Published',ok:1,tags:['ad'],
+  m:{v:'img/bremola.mp4',p:'img/bremola_p.jpg',dk:1},
+  tl:'Old camera sensors blur the image, and blur makes lane and object detection fail. BREMOLA scores how blurry a driving image is, with no clean reference, by combining its frequency spectrum with its edge strength.',
+  l:[['Paper','https://doi.org/10.3390/vehicles7010008'],['Code','https://github.com/woongchan789/BREMOLA'],['Project',N+'No-Reference-Image-Quality-Assessment-with-Moving-Spectrum-and-Laplacian-filter-for-Autonomous-drivi-245547aeecd5803e9497ee1db7d9db84']]},
+ {t:'Caption Re-ranking Evaluation Using Ensembled CLIP and Consensus Scores',
+  a:'K. Jeong*, W. Lee*, Woongchan Nam, M. Ma, Pilsung Kang',
+  v:'CVPR 2024 Workshops (NICE), pp. 7366–7372',st:'1st Place',ok:1,tags:['vl'],badge:'1st / 80 teams',
+  m:{x:'rk'},
+  tl:'Given an image and many candidate captions, pick the best one. We combine an ensemble of CLIP scores with a consensus score across captions, which won Topic 2 of the NICE challenge hosted by LG AI Research and CVPR.',
+  l:[['Code','https://github.com/woongchan789/ECO'],['Project',N+'CVPR-2024-NICE-Challenge-Caption-Re-ranking-Evaluation-Using-Ensembled-CLIP-and-Consensus-Scores-245547aeecd580849682d099812a2557']]}];
+const tags=[['all','All'],['ad','Autonomous Driving'],['eff','Efficient AI'],['anom','Anomaly Detection'],['vl','Vision-Language']];
+$('filt').innerHTML=tags.map(([k,n],i)=>`<button type="button" data-k="${k}" aria-pressed="${i==0}">${n}</button>`).join('');
+const xo=()=>{const hs=[[80,30],[20,15],[35,85],[60,70],[18,22],[90,40],[25,12],[40,95],[15,30],[70,20],[22,18],[55,60],[30,75],[12,20],[85,50],[28,14]];
+ return `<div class="fx xo"><span class="ttl">Score each unit with both losses</span><div class="cols">${hs.map(([a,b])=>`<div class="c${Math.max(a,b)<32?' p':''}"><i style="--h:${a}%"></i><i style="--h:${b}%"></i></div>`).join('')}</div><div class="lg"><span><b style="background:#2f7fe6"></b>Reasoning (CE)</span><span><b style="background:#f0a531"></b>Action (FM)</span><span style="color:#e0453a">× pruned</span></div></div>`};
+const caps=['a half dollar bill in a blue ball.','snowman in winter day.','a blue piggy bank with a pile of cash inside of it.','a blue piggy bank with a dollar bill sticking out of the top of it.'];
+const media=m=>m.v?`<video src="${m.v}" poster="${m.p}" muted loop playsinline autoplay preload="metadata"></video>`
+ :m.x==='xo'?xo()
+ :m.x==='wp'?`<div class="fx wp" data-wipe><div class="bar"><span class="r">Ours: RealSynth</span><span class="l">Prior methods</span></div><div class="im"><img src="img/real_n.jpg" alt="Defect made by RealSynth, blends into the surface"><img class="top" src="img/real_a.jpg" alt="Defect made by a prior method, looks pasted on"><svg viewBox="0 0 354 356" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M247,74 L283,124 L282,146 L274,169 L164,266 L132,286 L112,282 L98,263 L87,151 L104,86 L149,75Z"/></svg><span class="tint"></span><span class="tint2"></span><span class="ok bad">pasted-looking</span><span class="ok good">realistic</span></div><span class="hd"></span></div>`
+ :m.x==='rk'?`<div class="fx rk" data-rank><img src="img/piggy.jpg" alt="Reference image"><ul>${caps.map(c=>`<li><span>${c}</span></li>`).join('')}</ul></div>`
+ :`<img src="${m.i}" alt="" loading="lazy" class="${m.fit?'fit':''}">`;
+$('pubs').innerHTML=pubs.map((p,i)=>`<article class="pub rv" data-tags="${p.tags.join(' ')}">
+ <div class="media${p.m.dk?' dk':''}">${media(p.m)}${p.badge?`<span class="badge">${p.badge}</span>`:''}</div>
+ <div><h3>${p.t}</h3><p class="au">${bold(p.a)}</p>
+ <p class="ven"><i>${p.v}</i><span class="st ${p.ok?'ok':''}">${p.st}</span></p>
+ <div class="btns"><button type="button" aria-expanded="false" aria-controls="tl${i}">TL;DR</button>${p.l.map(([n,u])=>`<a href="${u}">${n}</a>`).join('')}</div>
+ <div class="tldr" id="tl${i}"><div><p>${p.tl}</p></div></div></div></article>`).join('');
+$('pubs').addEventListener('click',e=>{const b=e.target.closest('button[aria-controls]');if(!b)return;const o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',o);$(b.getAttribute('aria-controls')).classList.toggle('open',o)});
+$('pubs').addEventListener('pointermove',e=>{const p=e.target.closest('.pub');if(!p)return;const r=p.getBoundingClientRect();p.style.setProperty('--x',(e.clientX-r.left)+'px');p.style.setProperty('--y',(e.clientY-r.top)+'px')});
+$('filt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ $('filt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ document.querySelectorAll('.pub').forEach(p=>p.classList.toggle('gone',b.dataset.k!=='all'&&!p.dataset.tags.split(' ').includes(b.dataset.k)))});
+
+const talks=[['2024','KoLegalQA: A Korean Legal QA Dataset Grounded in Statute Articles','KIIE Fall Conference, First Author'],
+ ['2024','LANGCAD: Prompt Learning for Continual Image Anomaly Detection','Korean Data Mining Society Fall Conference, Co-author'],
+ ['2024','Relation-Centric Image Captioning with External Memory','KIIE Fall Conference, Co-author'],
+ ['2024','New Frontiers for Zero-Shot Image Captioning Evaluation','CVPR 2024 NICE Workshop, Co-author']];
+$('talks').innerHTML=talks.map(t=>`<li><time>${t[0]}</time><span>${t[1]}<br><small>${t[2]}</small></span></li>`).join('');
+
+/* RealSynth wipe: sweeps back and forth, drag to compare */
+document.querySelectorAll('[data-wipe]').forEach(w=>{let held=false,hover=false,t0=performance.now();
+ const set=v=>w.style.setProperty('--p',Math.max(0,Math.min(100,v))+'%');
+ const at=e=>{const r=w.getBoundingClientRect();set((e.clientX-r.left)/r.width*100)};
+ w.addEventListener('pointerdown',e=>{held=true;w.setPointerCapture(e.pointerId);at(e)});
+ w.addEventListener('pointermove',e=>{if(held||e.pointerType==='mouse')at(e)});
+ w.addEventListener('pointerup',()=>held=false);
+ w.addEventListener('pointerenter',()=>hover=true);w.addEventListener('pointerleave',()=>{hover=false;held=false;t0=performance.now()});
+ if(still)set(50);else(function f(t){if(!hover){const k=((t-t0)/5200)%1,e=.5-.5*Math.cos(k*2*Math.PI);set(4+92*e)}requestAnimationFrame(f)})(t0)});
+
+/* caption re-ranking */
+document.querySelectorAll('[data-rank]').forEach(r=>{const li=[...r.querySelectorAll('li')],sc=[38,22,74,92];let k=0;
+ const step=()=>{li.forEach(l=>{l.style.setProperty('--w','0%');l.classList.remove('best')});
+  setTimeout(()=>li.forEach((l,i)=>l.style.setProperty('--w',sc[i]+'%')),300);
+  setTimeout(()=>li[3].classList.add('best'),1400)};
+ if(still){li.forEach((l,i)=>l.style.setProperty('--w',sc[i]+'%'));li[3].classList.add('best')}else{step();setInterval(step,4200)}});
+
+/* logos + projects */
+const logos=['img/lginnotek.png','img/mobis_word.png','img/kogas.jpg','img/kakao.jpg','img/iitp.svg'];
+const strip=logos.map(s=>`<span><img src="${s}" alt=""></span>`).join('');
+$('marq').innerHTML=strip.repeat(4);
+const proj=[
+ {t:'Pruning Alpamayo for the Car',w:'LG Innotek × KAIST',lg:'img/lginnotek.png',k:['Autonomous Driving','Pruning','VLA'],d:'Cross-objective pruning of NVIDIA Alpamayo that keeps both reasoning and driving. It became MoOP (ICLR 2027 under review) and a NeurIPS 2026 workshop paper.',u:'https://cvlab-kaist.github.io/MoOP/'},
+ {t:'Text-to-Simulation for Robotics',w:'LG Innotek × KAIST',lg:'img/lginnotek.png',k:['Robotics','Isaac Sim','LLM + RAG'],d:'Describe a robot task in plain words and get a ready-to-run robot scene in Isaac Sim. I ported KAIST’s system to in-house LLM APIs and validated it end to end on my own.'},
+ {t:'Impregnation Line Quality AI',w:'Hyundai Mobis',lg:'img/mobis_word.png',k:['Manufacturing','Regression','Optimization'],d:'Predict product quality from process settings, then find the settings that hit a target quality.',u:N+'AI-245547aeecd5800ca7dbf80886b0d228'},
+ {t:'Equipment Health Monitoring AI',w:'KOGAS',lg:'img/kogas.jpg',sq:1,k:['Anomaly Detection','Time Series'],d:'Anomaly detection on gas-facility sensor time series, plus a plan for using multimodal AI.',u:N+'AI-245547aeecd5808f9991ed7048c86c1c'},
+ {t:'LLM Evaluation for Finance',w:'KakaoBank',lg:'img/kakao.jpg',sq:1,k:['LLM','Evaluation'],d:'A framework for measuring how well LLMs handle financial-domain questions.',u:N+'LLM-LLM-245547aeecd5801787fce22005a08aee'},
+ {t:'PRISM-Orch: Manufacturing AI Agents',w:'IITP National R&D Proposal',lg:'img/iitp.svg',k:['AI Agents','Autonomous Factory'],d:'Planned how monitoring, prediction and control agents split up work in an autonomous factory. Proposal stage.'}];
+$('proj').innerHTML=proj.map(p=>{const tag=p.u?'a':'div';return `<${tag} class="card rv"${p.u?` href="${p.u}"`:''}><span class="plate ${p.sq?'sq':''}"><img src="${p.lg}" alt="${p.w}"></span><h3>${p.t}</h3><p class="who">${p.w}</p><p>${p.d}</p><span class="kw">${p.k.map(x=>`<em>${x}</em>`).join('')}</span>${p.u?'<span class="go">Read more →</span>':''}</${tag}>`}).join('');
+document.querySelectorAll('a.card').forEach(c=>{
+ c.addEventListener('pointermove',e=>{if(still)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateX(${-y*6}deg) rotateY(${x*6}deg) translateY(-3px)`});
+ c.addEventListener('pointerleave',()=>c.style.transform='')});
+
+/* experience / education */
+const tl=arr=>arr.map(e=>`<div class="ti ${e.cur?'cur':''}">${e.lo?`<img class="lo" src="${e.lo}" alt="">`:''}<div class="hd"><h3>${e.h}</h3><time>${e.w}</time></div><p class="r">${e.r}</p>${e.b?`<ul>${e.b.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div>`).join('');
+$('exp').innerHTML=tl([
+ {h:'LG Innotek',lo:'img/lginnotek.png',w:'Oct 2025 – Present',cur:1,r:'AI Engineer<br>CTO / Physical AI Sensing Lab / AD System Development Team',
+  b:['<b>Present:</b> Neural Simulation with Gaussian Splatting and World Models for closed-loop evaluation.',
+     'Pruned NVIDIA Alpamayo, a driving VLA, with KAIST CVLAB so it keeps both reasoning and driving (MoOP, NeurIPS 2026 Workshop).',
+     'Made it small and fast enough to run in a car with Pruning and Quantization, and deployed it on Qualcomm and NVIDIA Jetson / Thor.',
+     'Fixed model-conversion bugs in vendor compilers by rewriting the graph.',
+     'Tested driving quality in closed loop with AlpaSim and NuRec.']}]);
+$('edu').innerHTML=tl([
+ {h:'Korea University',w:'Sep 2023 – Aug 2025',r:'M.S. in Industrial & Management Engineering<br>GPA 4.5 / 4.5',b:['Advisor: Prof. Pilsung Kang, <a href="https://dsba.snu.ac.kr/">DSBA Lab</a>']},
+ {h:'Hongik University',w:'Mar 2017 – Feb 2023',r:'B.S. in Industrial Engineering, Summa Cum Laude<br>GPA 4.13 / 4.5',b:['Advisor: Prof. Chunghun Ha, Production Management Lab']}]);
+
+const hon=[['2026','6th Place, Track 1','NVIDIA Physical AI AV OOD Reasoning Challenge'],
+ ['2024','1st Place (of 80 teams)','CVPR 2024 NICE Challenge'],
+ ['2023','Summa Cum Laude','Hongik University'],
+ ['2021–23','YEHS Next-Generation Engineering Leader','National Academy of Engineering of Korea']];
+$('hon').innerHTML=hon.map(h=>`<li><time>${h[0]}</time><span><b>${h[1]}</b><br><small style="color:var(--sub)">${h[2]}</small></span></li>`).join('');
+
+/* reveal + highlight */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv,.hl').forEach(el=>io.observe(el));
+
+/* scroll spy + progress */
+const links=[...document.querySelectorAll('#toc a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-35% 0px -60% 0px'});
+document.querySelectorAll('main section').forEach(s=>spy.observe(s));
+const bar=$('bar');addEventListener('scroll',()=>{const h=document.documentElement;bar.style.transform=`scaleX(${h.scrollTop/((h.scrollHeight-h.clientHeight)||1)})`},{passive:true});
+
+/* career road: the car drives past each stop */
+const road=$('road'),car=$('car'),stops=[...document.querySelectorAll('#stops .stop')];let rOn=true;
+const mark=t=>stops.forEach((st,i)=>st.classList.toggle('on',t>=i/(stops.length-1)-.02));
+if(still){road.style.setProperty('--t',1);mark(1)}else{
+ new IntersectionObserver(es=>{rOn=es[0].isIntersecting}).observe(road);
+ let t0=performance.now();
+ (function f(t){if(rOn){const k=((t-t0)/9000)%1.25,v=Math.min(k,1);road.style.setProperty('--t',v);car.style.setProperty('--t',v);mark(v)}requestAnimationFrame(f)})(t0)}
+stops.forEach((st,i)=>st.addEventListener('pointerenter',()=>st.style.transform='translateY(-3px)'));
+stops.forEach(st=>st.addEventListener('pointerleave',()=>st.style.transform=''));
+}
+</script>
+</body>
+</html>

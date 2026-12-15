@@ -79,7 +79,6 @@ aside h1{font-size:26px;line-height:1.15;margin:4px 0 0;letter-spacing:-.02em}
     <a href="mailto:woongchan789@naver.com" title="woongchan789@naver.com"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm14 10V9.8l-7 4.5-7-4.5V17z"/></svg>Email</a>
     <a href="https://github.com/woongchan789"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2"/></svg>GitHub</a>
     <a href="https://woongchan789.tistory.com/"><svg viewBox="0 0 24 24"><path d="M4 4h16v2H4zm0 4h10v2H4zm0 4h16v2H4zm0 4h10v2H4z"/></svg>Blog</a>
-    <a href="https://special-ornament-de4.notion.site/"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zm8 1.5V8h4.5zM8 12h8v1.5H8zm0 3.5h8V17H8z"/></svg>Portfolio</a>
   </div>
   <nav class="toc" id="toc">
     <a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#honors">Honors</a><a href="#education">Education</a>
@@ -329,7 +328,6 @@ footer{margin:56px 0 40px;padding-top:18px;border-top:1px solid var(--line);font
 const $=id=>document.getElementById(id);
 const ME='Woongchan Nam';
 const bold=s=>s.replace(ME,'<b>'+ME+'</b>');
-const N='https://special-ornament-de4.notion.site/p/';
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* typing */
@@ -366,25 +364,25 @@ const pubs=[
   v:'NeurIPS 2026 Workshop (VLM4RWD)',st:'Accepted',ok:1,tags:['ad','eff'],
   m:{x:'xo'},
   tl:'Standard LLM pruning ranks weights by the language loss alone. A reasoning VLA is trained on two losses, one for reasoning (CE) and one for actions (FM), so we rank weights by both at once.',
-  l:[['Project',N+'One-Loss-Is-Not-Enough-Cross-Objective-Structured-Pruning-for-Reasoning-VLA-Models-3d8547aeecd580a79252c3d3f2d936ff']]},
+  l:[]},
  {t:'RealSynth: A Realistic Anomaly Synthesis Strategy in 3D Anomaly Detection',
   a:'Woongchan Nam, Woojun Lee, Pilsung Kang†',
   v:'Information Sciences',st:'Under Review',tags:['anom'],
   m:{x:'wp'},
   tl:'Some defects only show up with depth, so 3D anomaly detection needs fake defects to train on. Existing methods paste boxes or blobs; RealSynth makes defects that follow the object’s real surface in both the image and the point cloud.',
-  l:[['Project',N+'RealSynth-A-Realistic-Anomaly-Synthesis-Strategy-in-3D-Anomaly-Detection-245547aeecd580b89acae77f10a7a1c7']]},
+  l:[]},
  {t:'No-Reference Image Quality Assessment with Moving Spectrum and Laplacian Filter for Autonomous Driving Environment',
   a:'Woongchan Nam, T. Youn, Chunghun Ha',
   v:'Vehicles 7(1), 8, 2025',st:'Published',ok:1,tags:['ad'],
   m:{v:'img/bremola.mp4',p:'img/bremola_p.jpg',dk:1},
   tl:'Old camera sensors blur the image, and blur makes lane and object detection fail. BREMOLA scores how blurry a driving image is, with no clean reference, by combining its frequency spectrum with its edge strength.',
-  l:[['Paper','https://doi.org/10.3390/vehicles7010008'],['Code','https://github.com/woongchan789/BREMOLA'],['Project',N+'No-Reference-Image-Quality-Assessment-with-Moving-Spectrum-and-Laplacian-filter-for-Autonomous-drivi-245547aeecd5803e9497ee1db7d9db84']]},
+  l:[['Paper','https://doi.org/10.3390/vehicles7010008'],['Code','https://github.com/woongchan789/BREMOLA']]},
  {t:'Caption Re-ranking Evaluation Using Ensembled CLIP and Consensus Scores',
   a:'K. Jeong*, W. Lee*, Woongchan Nam, M. Ma, Pilsung Kang',
   v:'CVPR 2024 Workshops (NICE), pp. 7366–7372',st:'1st Place',ok:1,tags:['vl'],badge:'1st / 80 teams',
   m:{x:'rk'},
   tl:'Given an image and many candidate captions, pick the best one. We combine an ensemble of CLIP scores with a consensus score across captions, which won Topic 2 of the NICE challenge hosted by LG AI Research and CVPR.',
-  l:[['Code','https://github.com/woongchan789/ECO'],['Project',N+'CVPR-2024-NICE-Challenge-Caption-Re-ranking-Evaluation-Using-Ensembled-CLIP-and-Consensus-Scores-245547aeecd580849682d099812a2557']]}];
+  l:[['Code','https://github.com/woongchan789/ECO']]}];
 const tags=[['all','All'],['ad','Autonomous Driving'],['eff','Efficient AI'],['anom','Anomaly Detection'],['vl','Vision-Language']];
 $('filt').innerHTML=tags.map(([k,n],i)=>`<button type="button" data-k="${k}" aria-pressed="${i==0}">${n}</button>`).join('');
 const xo=()=>{const hs=[[80,30],[20,15],[35,85],[60,70],[18,22],[90,40],[25,12],[40,95],[15,30],[70,20],[22,18],[55,60],[30,75],[12,20],[85,50],[28,14]];
@@ -437,9 +435,9 @@ $('marq').innerHTML=strip.repeat(4);
 const proj=[
  {t:'Pruning Alpamayo for the Car',w:'LG Innotek × KAIST',lg:'img/lginnotek.png',k:['Autonomous Driving','Pruning','VLA'],d:'Cross-objective pruning of NVIDIA Alpamayo that keeps both reasoning and driving. It became MoOP (ICLR 2027 under review) and a NeurIPS 2026 workshop paper.',u:'https://cvlab-kaist.github.io/MoOP/'},
  {t:'Text-to-Simulation for Robotics',w:'LG Innotek × KAIST',lg:'img/lginnotek.png',k:['Robotics','Isaac Sim','LLM + RAG'],d:'Describe a robot task in plain words and get a ready-to-run robot scene in Isaac Sim. I ported KAIST’s system to in-house LLM APIs and validated it end to end on my own.'},
- {t:'Impregnation Line Quality AI',w:'Hyundai Mobis',lg:'img/mobis_word.png',k:['Manufacturing','Regression','Optimization'],d:'Predict product quality from process settings, then find the settings that hit a target quality.',u:N+'AI-245547aeecd5800ca7dbf80886b0d228'},
- {t:'Equipment Health Monitoring AI',w:'KOGAS',lg:'img/kogas.jpg',sq:1,k:['Anomaly Detection','Time Series'],d:'Anomaly detection on gas-facility sensor time series, plus a plan for using multimodal AI.',u:N+'AI-245547aeecd5808f9991ed7048c86c1c'},
- {t:'LLM Evaluation for Finance',w:'KakaoBank',lg:'img/kakao.jpg',sq:1,k:['LLM','Evaluation'],d:'A framework for measuring how well LLMs handle financial-domain questions.',u:N+'LLM-LLM-245547aeecd5801787fce22005a08aee'},
+ {t:'Impregnation Line Quality AI',w:'Hyundai Mobis',lg:'img/mobis_word.png',k:['Manufacturing','Regression','Optimization'],d:'Predict product quality from process settings, then find the settings that hit a target quality.'},
+ {t:'Equipment Health Monitoring AI',w:'KOGAS',lg:'img/kogas.jpg',sq:1,k:['Anomaly Detection','Time Series'],d:'Anomaly detection on gas-facility sensor time series, plus a plan for using multimodal AI.'},
+ {t:'LLM Evaluation for Finance',w:'KakaoBank',lg:'img/kakao.jpg',sq:1,k:['LLM','Evaluation'],d:'A framework for measuring how well LLMs handle financial-domain questions.'},
  {t:'PRISM-Orch: Manufacturing AI Agents',w:'IITP National R&D Proposal',lg:'img/iitp.svg',k:['AI Agents','Autonomous Factory'],d:'Planned how monitoring, prediction and control agents split up work in an autonomous factory. Proposal stage.'}];
 $('proj').innerHTML=proj.map(p=>{const tag=p.u?'a':'div';return `<${tag} class="card rv"${p.u?` href="${p.u}"`:''}><span class="plate ${p.sq?'sq':''}"><img src="${p.lg}" alt="${p.w}"></span><h3>${p.t}</h3><p class="who">${p.w}</p><p>${p.d}</p><span class="kw">${p.k.map(x=>`<em>${x}</em>`).join('')}</span>${p.u?'<span class="go">Read more →</span>':''}</${tag}>`}).join('');
 document.querySelectorAll('a.card').forEach(c=>{

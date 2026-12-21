@@ -456,7 +456,7 @@ document.querySelectorAll('a.card').forEach(c=>{
 /* experience / education */
 const tl=arr=>arr.map(e=>`<div class="ti ${e.cur?'cur':''} ${e.nx?'nx':''}">${e.lo?`<img class="lo" src="${e.lo}" alt="">`:''}<div class="hd"><h3>${e.h}</h3><time>${e.w}</time></div><p class="r">${e.r}</p>${e.b?`<ul>${e.b.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div>`).join('');
 $('exp').innerHTML=tl([
- {h:'HD Korea Shipbuilding & Offshore Engineering',lo:'img/hdhyundai.png',w:'Starting Jan 2027',nx:1,r:'AI Researcher<br>Future Technology Research Institute / Naval Technology Research Institute',b:['Perception and decision-making AI for unmanned naval vessels.']},
+ {h:'HD Korea Shipbuilding & Offshore Engineering',lo:'img/hdksoe.svg',w:'Starting Jan 2027',nx:1,r:'AI Researcher<br>Future Technology Research Institute / Naval Technology Research Institute',b:['Perception and decision-making AI for unmanned naval vessels.']},
  {h:'LG Innotek',lo:'img/lginnotek.png',w:'Oct 2025 – Present',cur:1,r:'AI Engineer<br>CTO / Physical AI Sensing Lab / AD System Development Team',
   b:['<b>Present:</b> Neural Simulation with Gaussian Splatting and World Models for closed-loop evaluation.',
      'Pruned NVIDIA Alpamayo, a driving VLA, with KAIST CVLAB so it keeps both reasoning and driving (MoOP at ICLR 2027, NeurIPS 2026 Workshop).',

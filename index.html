@@ -143,7 +143,7 @@ aside h1{font-size:26px;line-height:1.15;margin:4px 0 0;letter-spacing:-.02em}
   <p class="big rv">I make autonomous AI <span class="hl">small enough to run on real machines</span> and <span class="hl">robust enough to trust</span>.</p>
   <p class="now rv">present → <b id="typer">Model Pruning</b></p>
   <div class="rv">
-    <p>From January 2027 I'm joining <strong>HD Korea Shipbuilding &amp; Offshore Engineering</strong> as an AI Researcher at the Naval Technology Research Institute, building <span class="hl">Perception and Decision-Making AI for Unmanned Naval Vessels</span>.</p>
+    <p>From January 2027 I'm joining <strong>HD Korea Shipbuilding &amp; Offshore Engineering</strong> as an AI Researcher at the Naval Technology Research Institute, building <span class="hl">Perception and Decision-Making AI for Unmanned Naval Vessels</span>: sensor fusion, vision-based detection and condition-based maintenance. It brings my two tracks together, autonomous driving perception on edge devices and industrial anomaly detection.</p>
     <p>Right now I'm an AI engineer at <strong>LG Innotek</strong>, where I take large Vision-Language-Action (VLA) driving models and get them running on real automotive chips through <span class="hl">Pruning, Quantization and On-Device Deployment</span> on Qualcomm and NVIDIA Jetson / Thor. Now I'm working on <span class="hl">Neural Simulation</span> (Gaussian Splatting, World Models) to test driving models in closed loop.</p>
     <p>Before that I did my M.S. at <strong>Korea University</strong> in the <a href="https://dsba.snu.ac.kr/">DSBA Lab</a>, advised by Prof. Pilsung Kang, working on <span class="hl">Industrial Anomaly Detection</span> and Vision-Language Models. I studied industrial engineering, so I care about one thing most: does the model actually work in the field?</p>
   </div>
@@ -338,7 +338,7 @@ const bold=s=>s.replace(ME,'<b>'+ME+'</b>');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* typing */
-const words=['Model Pruning','Quantization','On-Device Deployment','Neural Simulation','Naval Autonomy'];
+const words=['Model Pruning','Quantization','On-Device Deployment','Neural Simulation','Sensor Fusion','Naval Autonomy'];
 const ty=$('typer');let wi=0,ci=words[0].length,del=true;
 if(!still){setTimeout(function tick(){if(del){ci--;if(ci<=0){del=false;wi=(wi+1)%words.length}}else ci++;
  const cur=words[wi];ty.textContent=cur.slice(0,Math.max(ci,0));
@@ -456,7 +456,7 @@ document.querySelectorAll('a.card').forEach(c=>{
 /* experience / education */
 const tl=arr=>arr.map(e=>`<div class="ti ${e.cur?'cur':''} ${e.nx?'nx':''}">${e.lo?`<img class="lo" src="${e.lo}" alt="">`:''}<div class="hd"><h3>${e.h}</h3><time>${e.w}</time></div><p class="r">${e.r}</p>${e.b?`<ul>${e.b.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div>`).join('');
 $('exp').innerHTML=tl([
- {h:'HD Korea Shipbuilding & Offshore Engineering',lo:'img/hdksoe.svg',w:'Starting Jan 2027',nx:1,r:'AI Researcher<br>Future Technology Research Institute / Naval Technology Research Institute',b:['Perception and decision-making AI for unmanned naval vessels.']},
+ {h:'HD Korea Shipbuilding & Offshore Engineering',lo:'img/hdksoe.svg',w:'Starting Jan 2027',nx:1,r:'AI Researcher<br>Future Technology Research Institute / Naval Technology Research Institute',b:['Upcoming focus: perception and decision-making AI for unmanned naval vessels.','Sensor fusion for situational awareness and decision-making logic.','Computer vision for maritime detection and visual analysis.','Condition-based maintenance (CBM) and response control for naval ship equipment.']},
  {h:'LG Innotek',lo:'img/lginnotek.png',w:'Oct 2025 – Present',cur:1,r:'AI Engineer<br>CTO / Physical AI Sensing Lab / AD System Development Team',
   b:['<b>Present:</b> Neural Simulation with Gaussian Splatting and World Models for closed-loop evaluation.',
      'Pruned NVIDIA Alpamayo, a driving VLA, with KAIST CVLAB so it keeps both reasoning and driving (MoOP at ICLR 2027, NeurIPS 2026 Workshop).',

@@ -49,6 +49,9 @@ aside h1{font-size:26px;line-height:1.15;margin:4px 0 0;letter-spacing:-.02em}
 .aff{font-size:14px;color:var(--sub);line-height:1.55;margin:0;display:flex;gap:10px;align-items:flex-start}
 .aff img{width:30px;height:30px;flex:none;margin-top:2px}
 .aff b{color:var(--ink);font-weight:650}
+.aff .soon{font-style:normal;font:600 11.5px var(--mono);color:#fff;background:linear-gradient(90deg,var(--sky),#2f7fe6);padding:1px 7px;border-radius:4px}
+.aff.prev{opacity:.75;margin-top:-6px}
+.aff.prev img{width:24px;height:24px;margin-left:3px}
 .soc{display:flex;flex-wrap:wrap;gap:6px}
 .soc a{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 11px;border:1px solid var(--line);border-radius:999px;color:var(--ink);font-size:13.5px;transition:border-color .2s,background .2s,transform .2s}
 .soc a:hover{border-color:var(--sky);background:var(--soft);text-decoration:none;transform:translateY(-2px)}
@@ -74,7 +77,8 @@ aside h1{font-size:26px;line-height:1.15;margin:4px 0 0;letter-spacing:-.02em}
     <h1>Woongchan Nam</h1>
     <p class="kr">남웅찬</p>
   </div>
-  <p class="aff"><img src="img/lg_mark.png" alt="LG Innotek"><span><b>AI Engineer</b>, LG Innotek<br>CTO / Physical AI Sensing Lab<br>AD System Development Team</span></p>
+  <p class="aff"><img src="img/hd_mark.png" alt="HD Hyundai"><span><b>AI Researcher</b>, HD KSOE<br>Naval Technology Research Institute<br><em class="soon">Starting Jan 2027</em></span></p>
+  <p class="aff prev"><img src="img/lg_mark.png" alt="LG Innotek"><span><b>AI Engineer</b>, LG Innotek<br>AD System Development Team</span></p>
   <div class="soc">
     <a href="mailto:woongchan789@naver.com" title="woongchan789@naver.com"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7zm14 10V9.8l-7 4.5-7-4.5V17z"/></svg>Email</a>
     <a href="https://github.com/woongchan789"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2"/></svg>GitHub</a>
@@ -132,14 +136,15 @@ aside h1{font-size:26px;line-height:1.15;margin:4px 0 0;letter-spacing:-.02em}
       <div class="stop"><i></i><time>2017</time><b>Industrial Engineering</b><small>Hongik University</small></div>
       <div class="stop"><i></i><time>2022</time><b>Camera Image Quality</b><small>BREMOLA for driving cameras</small></div>
       <div class="stop"><i></i><time>2023</time><b>Industrial Anomaly Detection</b><small>Korea University, DSBA</small></div>
-      <div class="stop"><i></i><time>2025</time><b>Efficient Driving VLA</b><small>LG Innotek</small></div>
-      <div class="stop here"><i></i><time>Now</time><b>Neural Simulation</b><small>Closed-loop evaluation</small></div>
+      <div class="stop"><i></i><time>2025</time><b>Driving VLA &amp; Neural Simulation</b><small>LG Innotek</small></div>
+      <div class="stop here"><i></i><time>2027</time><b>Naval Autonomy</b><small>HD KSOE</small></div>
     </div>
   </div>
-  <p class="big rv">I make driving AI <span class="hl">small enough to run in a car</span> and <span class="hl">robust enough to trust</span>.</p>
+  <p class="big rv">I make autonomous AI <span class="hl">small enough to run on real machines</span> and <span class="hl">robust enough to trust</span>.</p>
   <p class="now rv">present → <b id="typer">Model Pruning</b></p>
   <div class="rv">
-    <p>I'm an AI engineer at <strong>LG Innotek</strong>, where I take large Vision-Language-Action (VLA) driving models and get them running on real automotive chips through <span class="hl">Pruning, Quantization and On-Device Deployment</span> on Qualcomm and NVIDIA Jetson / Thor. Now I'm working on <span class="hl">Neural Simulation</span> (Gaussian Splatting, World Models) to test driving models in closed loop.</p>
+    <p>From January 2027 I'm joining <strong>HD Korea Shipbuilding &amp; Offshore Engineering</strong> as an AI Researcher at the Naval Technology Research Institute, building <span class="hl">Perception and Decision-Making AI for Unmanned Naval Vessels</span>.</p>
+    <p>Right now I'm an AI engineer at <strong>LG Innotek</strong>, where I take large Vision-Language-Action (VLA) driving models and get them running on real automotive chips through <span class="hl">Pruning, Quantization and On-Device Deployment</span> on Qualcomm and NVIDIA Jetson / Thor. Now I'm working on <span class="hl">Neural Simulation</span> (Gaussian Splatting, World Models) to test driving models in closed loop.</p>
     <p>Before that I did my M.S. at <strong>Korea University</strong> in the <a href="https://dsba.snu.ac.kr/">DSBA Lab</a>, advised by Prof. Pilsung Kang, working on <span class="hl">Industrial Anomaly Detection</span> and Vision-Language Models. I studied industrial engineering, so I care about one thing most: does the model actually work in the field?</p>
   </div>
 </section>
@@ -279,8 +284,10 @@ a.card:hover{border-color:var(--sky);box-shadow:0 14px 30px -18px var(--sky);tex
 .ti{position:relative;padding:0 0 26px}
 .ti::before{content:"";position:absolute;left:-22px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--sky)}
 .ti.cur::before{background:var(--sky);animation:pulse 2s infinite}
+.ti.nx::before{border-style:dashed;background:var(--mark)}
+.ti.nx time{color:var(--acc);font-weight:600}
 @keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--sky) 60%,transparent)}70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
-.ti .lo{height:26px;width:auto;max-width:190px;object-fit:contain;object-position:left;margin:0 0 8px;display:block}
+.ti .lo{height:20px;width:auto;max-width:200px;object-fit:contain;object-position:left;margin:0 0 8px;display:block;background:#fff;padding:5px 9px;border-radius:7px;box-sizing:content-box;border:1px solid light-dark(var(--line),transparent)}
 .ti .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px}
 .ti h3{font-size:17px;margin:0}.ti time{font:13px var(--mono);color:var(--sub)}
 .ti .r{margin:2px 0 6px;color:var(--sub);font-size:15px}
@@ -331,7 +338,7 @@ const bold=s=>s.replace(ME,'<b>'+ME+'</b>');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* typing */
-const words=['Model Pruning','Quantization','On-Device Deployment','Neural Simulation','Closed-Loop Evaluation'];
+const words=['Model Pruning','Quantization','On-Device Deployment','Neural Simulation','Naval Autonomy'];
 const ty=$('typer');let wi=0,ci=words[0].length,del=true;
 if(!still){setTimeout(function tick(){if(del){ci--;if(ci<=0){del=false;wi=(wi+1)%words.length}}else ci++;
  const cur=words[wi];ty.textContent=cur.slice(0,Math.max(ci,0));
@@ -339,8 +346,10 @@ if(!still){setTimeout(function tick(){if(del){ci--;if(ci<=0){del=false;wi=(wi+1)
 
 /* news */
 const news=[
- ['Nov 2026','<b>MoOP</b> is out on <a href="https://arxiv.org/abs/2611.31240">arXiv</a> and under review at <b>ICLR 2027</b>.',1],
- ['2026','<b>One Loss Is Not Enough</b> was accepted to the <b>NeurIPS 2026 Workshop</b> (VLM4RWD).',1],
+ ['Dec 2026','I’ll join <b>HD Korea Shipbuilding &amp; Offshore Engineering</b> as an AI Researcher (Naval Technology Research Institute) in Jan 2027.',1],
+ ['Dec 2026','<b>MoOP</b> was accepted to <b>ICLR 2027</b>!',1],
+ ['Nov 2026','<b>MoOP</b> is out on <a href="https://arxiv.org/abs/2611.31240">arXiv</a>.'],
+ ['2026','<b>One Loss Is Not Enough</b> was accepted to the <b>NeurIPS 2026 Workshop</b> (VLM4RWD).'],
  ['2026','Placed <b>6th of 43 teams</b> in Track 1 of the NVIDIA Physical AI AV OOD Reasoning Challenge.'],
  ['Oct 2025','Joined <b>LG Innotek</b> as an AI engineer for autonomous driving.'],
  ['Aug 2025','Received my M.S. from <b>Korea University</b>.'],
@@ -355,7 +364,7 @@ $('moreNews').onclick=e=>{const h=document.querySelectorAll('#newsList li.hide')
 const pubs=[
  {t:'MoOP: Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action',
   a:'Seongchan Kim, Soowon Son, Sangoh Kim, Hyunah Ko, Eunbeen Hong, Hyunkoo Lee, Sanghyun Lee, WonJun Moon, Kihong Kim, Dongyeon Son, Woongchan Nam, Seungryong Kim†',
-  v:'arXiv Preprint, 2026',st:'ICLR 2027 Under Review',tags:['ad','eff'],
+  v:'International Conference on Learning Representations (ICLR), 2027',st:'Accepted',ok:1,tags:['ad','eff'],badge:'ICLR 2027',
   m:{v:'img/moop.mp4',p:'img/moop.jpg'},
   tl:'Pruning a driving VLA by one objective breaks the other: keep only what reasoning needs and the car crashes, keep only what driving needs and the explanation goes wrong. MoOP scores every part of the model for both reasoning and action and removes what neither needs.',
   l:[['arXiv','https://arxiv.org/abs/2611.31240'],['Project','https://cvlab-kaist.github.io/MoOP/'],['Code','https://github.com/cvlab-kaist/MoOP']]},
@@ -433,7 +442,7 @@ const logos=['img/lginnotek.png','img/mobis_word.png','img/kogas.jpg','img/kakao
 const strip=logos.map(s=>`<span><img src="${s}" alt=""></span>`).join('');
 $('marq').innerHTML=strip.repeat(4);
 const proj=[
- {t:'Pruning Alpamayo for the Car',w:'LG Innotek × KAIST',lg:'img/lginnotek.png',k:['Autonomous Driving','Pruning','VLA'],d:'Cross-objective pruning of NVIDIA Alpamayo that keeps both reasoning and driving. It became MoOP (ICLR 2027 under review) and a NeurIPS 2026 workshop paper.',u:'https://cvlab-kaist.github.io/MoOP/'},
+ {t:'Pruning Alpamayo for the Car',w:'LG Innotek × KAIST',lg:'img/lginnotek.png',k:['Autonomous Driving','Pruning','VLA'],d:'Cross-objective pruning of NVIDIA Alpamayo that keeps both reasoning and driving. It became MoOP (ICLR 2027) and a NeurIPS 2026 workshop paper.',u:'https://cvlab-kaist.github.io/MoOP/'},
  {t:'Text-to-Simulation for Robotics',w:'LG Innotek × KAIST',lg:'img/lginnotek.png',k:['Robotics','Isaac Sim','LLM + RAG'],d:'Describe a robot task in plain words and get a ready-to-run robot scene in Isaac Sim. I ported KAIST’s system to in-house LLM APIs and validated it end to end on my own.'},
  {t:'Impregnation Line Quality AI',w:'Hyundai Mobis',lg:'img/mobis_word.png',k:['Manufacturing','Regression','Optimization'],d:'Predict product quality from process settings, then find the settings that hit a target quality.'},
  {t:'Equipment Health Monitoring AI',w:'KOGAS',lg:'img/kogas.jpg',sq:1,k:['Anomaly Detection','Time Series'],d:'Anomaly detection on gas-facility sensor time series, plus a plan for using multimodal AI.'},
@@ -445,11 +454,12 @@ document.querySelectorAll('a.card').forEach(c=>{
  c.addEventListener('pointerleave',()=>c.style.transform='')});
 
 /* experience / education */
-const tl=arr=>arr.map(e=>`<div class="ti ${e.cur?'cur':''}">${e.lo?`<img class="lo" src="${e.lo}" alt="">`:''}<div class="hd"><h3>${e.h}</h3><time>${e.w}</time></div><p class="r">${e.r}</p>${e.b?`<ul>${e.b.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div>`).join('');
+const tl=arr=>arr.map(e=>`<div class="ti ${e.cur?'cur':''} ${e.nx?'nx':''}">${e.lo?`<img class="lo" src="${e.lo}" alt="">`:''}<div class="hd"><h3>${e.h}</h3><time>${e.w}</time></div><p class="r">${e.r}</p>${e.b?`<ul>${e.b.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div>`).join('');
 $('exp').innerHTML=tl([
+ {h:'HD Korea Shipbuilding & Offshore Engineering',lo:'img/hdhyundai.png',w:'Starting Jan 2027',nx:1,r:'AI Researcher<br>Future Technology Research Institute / Naval Technology Research Institute',b:['Perception and decision-making AI for unmanned naval vessels.']},
  {h:'LG Innotek',lo:'img/lginnotek.png',w:'Oct 2025 – Present',cur:1,r:'AI Engineer<br>CTO / Physical AI Sensing Lab / AD System Development Team',
   b:['<b>Present:</b> Neural Simulation with Gaussian Splatting and World Models for closed-loop evaluation.',
-     'Pruned NVIDIA Alpamayo, a driving VLA, with KAIST CVLAB so it keeps both reasoning and driving (MoOP, NeurIPS 2026 Workshop).',
+     'Pruned NVIDIA Alpamayo, a driving VLA, with KAIST CVLAB so it keeps both reasoning and driving (MoOP at ICLR 2027, NeurIPS 2026 Workshop).',
      'Made it small and fast enough to run in a car with Pruning and Quantization, and deployed it on Qualcomm and NVIDIA Jetson / Thor.',
      'Fixed model-conversion bugs in vendor compilers by rewriting the graph.',
      'Tested driving quality in closed loop with AlpaSim and NuRec.']},
